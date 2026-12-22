@@ -4,7 +4,7 @@ title: "Resume"
 ---
 ## Preview
 
-<iframe src="/assets/files/resume.pdf" width="100%" height="600px" style="border: none;"></iframe>
+<iframe src="/assets/files/TRISTAN RESUME.pdf" width="100%" height="600px" style="border: none;"></iframe>
 
 ## Download
 
