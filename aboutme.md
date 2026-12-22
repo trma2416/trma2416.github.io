@@ -1,15 +1,17 @@
 ## About Me
 
-A little bit of background about me — I grew up in a small mountain town in southwest Colorado called Durango. Growing up, I took full advantage of the surrounding wilderness by mountain biking, fly fishing, hiking, camping, snowboarding, rock climbing, and enjoying many other outdoor activities. While in high school, I discovered that I had an aptitude for math, and in college, I wanted to explore that curiosity further.
+I am currently a graduate student at the University of Colorado Boulder, pursuing an M.S. in Data Science. My interests span machine learning, artificial intelligence, and the application of data-driven approaches to solving practical problems. I am particularly interested in how machine learning can uncover meaningful patterns, generate actionable insights, and support informed decision-making. I am also passionate about developing and implementing AI systems, evaluating their outputs, and using those evaluations to improve their accuracy, reliability, and effectiveness in real-world applications. Ultimately, I hope to bridge the gap between data science and AI engineering by developing intelligent systems that are not only innovative but also practical, reliable, and valuable.
 
 ## Education
 
-Following my interests, I began attending the University of Colorado Boulder in 2018. Initially, I was an undeclared major and unsure of what career path I wanted to pursue. After a year of discussion with friends and family, I decided to pursue a degree in Physics. I earned a B.A. in Physics in the fall of 2022.
+My higher education journey started at the University of Colorado Boulder, where I obtained my Bachelors in Physics. Throughout my coursework I learned many practical skills that translate well into my graduate studies such as: Linear Algebra, Calculus, Differential Equations, Thermodynamics, and the Problem solving thought processes that I rely on today. Additionally, I was an undergraduate research assistant for the Department of Chemical and Biological Engineering department, where I participated in Sodium-Ion Battery research, modeling using experimental data using python.
 
-During my undergraduate studies, I had the opportunity to perform research in renewable energy — specifically in battery technology — where I used optical techniques to analyze materials used in developing technologies. This was my first significant experience with coding, where I used Python for data manipulation and visualization to conduct the analysis. This sparked my interest in computer science and made me eager to learn more.
+I continued to strengthen my programming skills by attending CU's post-baccalauriate online Computer Science program where I took couses such as: Discrete Structures, Data Structures, Algorithms, Intro to Data Science, and Software Development. This laid my foundation Data Science skills and helped me determine which discipline of Computer Science that I would ultimately pursue.
 
-As of fall 2024, I am a student in the Applied Computer Science program at the University of Colorado Boulder, pursuing a B.S. in Applied Computer Science. I aspire to gain acceptance into a graduate program in Computer Science or Data Science.
+Expanding upon those skills in the residential MS Data Science program, my coursework includes Statistical methods, Data Mining, Data Ethics, and Machine Learning. I hope to explore more in depth topics such as NLP, Deep Learning, Computer Vision and AI courses to strenghten my AI and Machine Learning skills. 
 
-## Technical Skills
+## Projects
 
-So far, I have learned C++ and Python. In my previous research experience, I used Python libraries such as `pandas`, `scipy`, `lmfit`, and `numpy` for peak fitting, along with `matplotlib` for data visualization. In my academic program, I have studied data structures and algorithms and applied them to solve real-world problems. Some of the technologies and tools I am currently learning include Git and GitHub, CMake, PyTorch, Hugging Face, and more.
+- [Fantasy Football Machine Learning Repository](https://github.com/trma2416/Fantasy-Football-Forecasting)
+- [Dijkstra's Algorithm Implementation](https://github.com/trma2416/Shortest-Flight-Path-Distances-in-US-)
+
